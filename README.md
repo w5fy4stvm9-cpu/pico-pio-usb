@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [sekigon-gonnoc](https://github.com/sekigon-gonnoc) project's [Pico-PIO-USB](https://github.com/sekigon-gonnoc/Pico-PIO-USB). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # Pico-PIO-USB
 
 USB host/device implementation using PIO of raspberry pi pico (RP2040).
